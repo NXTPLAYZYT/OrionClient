@@ -1,6 +1,6 @@
 # OrionClient
 
-A custom Windows Roblox launcher and client optimizer with a **Liquid Glass Black & White** aesthetic, built on [RiftStrap](https://github.com/N3XT3R1337/RiftStrap) / [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap).
+A custom Windows Roblox launcher and client optimizer with a **Liquid Glass Black & White** aesthetic, built on [OrionClient](https://github.com/N3XT3R1337/OrionClient) / [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap).
 
 ## Features
 
@@ -20,18 +20,18 @@ A custom Windows Roblox launcher and client optimizer with a **Liquid Glass Blac
 Requires **.NET 8 SDK** and Windows 10 or later.
 
 ```powershell
-dotnet build RiftStrap.sln -c Release
+dotnet build OrionClient.sln -c Release
 ```
 
-Output: `RiftStrap/bin/Release/net8.0-windows/OrionClient.exe`
+Output: `OrionClient/bin/Release/net8.0-windows/OrionClient.exe`
 
 ## Publishing a Release (self-contained single exe)
 
 ```powershell
-dotnet publish RiftStrap/RiftStrap.csproj -c Release -r win-x64 -p:PublishSingleFile=true --self-contained true
+dotnet publish OrionClient/OrionClient.csproj -c Release -r win-x64 -p:PublishSingleFile=true --self-contained true
 ```
 
-Output: `RiftStrap/bin/Release/net8.0-windows/win-x64/publish/OrionClient.exe`
+Output: `OrionClient/bin/Release/net8.0-windows/win-x64/publish/OrionClient.exe`
 
 ## License
 

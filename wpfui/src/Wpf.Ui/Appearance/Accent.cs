@@ -169,7 +169,7 @@ public static class Accent
     /// </summary>
     public static Color GetColorizationColor()
     {
-        // RiftStrap: always return monochrome white, never read Windows system blue
+        // OrionClient: always return monochrome white, never read Windows system blue
         return Color.FromRgb(0xFA, 0xFA, 0xFA);
     }
 

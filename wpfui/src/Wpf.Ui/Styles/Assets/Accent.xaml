@@ -1,9 +1,9 @@
 <!--
-    Modified by RiftStrap — monochrome white accent
+    Modified by OrionClient — monochrome white accent
 -->
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
-    <!-- RiftStrap: monochrome white accent instead of system blue -->
+    <!-- OrionClient: monochrome white accent instead of system blue -->
     <Color x:Key="SystemAccentColor">#FFFFFF</Color>
     <Color x:Key="SystemAccentColorPrimary">#FFFFFF</Color>
     <Color x:Key="SystemAccentColorSecondary">#D9FFFFFF</Color>

@@ -1,4 +1,4 @@
-name: Build RiftStrap
+name: Build OrionClient
 
 on:
   push:
@@ -25,23 +25,23 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore
-        run: dotnet restore RiftStrap.sln
+        run: dotnet restore OrionClient.sln
 
       - name: Build
-        run: dotnet build RiftStrap.sln -c Release --no-restore -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }}
+        run: dotnet build OrionClient.sln -c Release --no-restore -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }}
 
       - name: Publish
-        run: dotnet publish RiftStrap/RiftStrap.csproj -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }} -o publish
+        run: dotnet publish OrionClient/OrionClient.csproj -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:CommitHash=${{ github.sha }} -p:CommitRef=${{ github.ref_type }}/${{ github.ref_name }} -o publish
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: RiftStrap-x64
-          path: publish/RiftStrap.exe
+          name: OrionClient-x64
+          path: publish/OrionClient.exe
 
       - name: Create Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: publish/RiftStrap.exe
+          files: publish/OrionClient.exe
           generate_release_notes: true

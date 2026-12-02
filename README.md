@@ -1,6 +1,6 @@
 # OrionClient
 
-A custom Windows Roblox launcher and client optimizer with a **Liquid Glass Black & White** aesthetic, built on [OrionClient](https://github.com/N3XT3R1337/OrionClient) / [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap).
+A custom Windows Roblox launcher and client optimizer with a **Liquid Glass Black & White** aesthetic, built on [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap).
 
 ## Features
 
@@ -28,7 +28,7 @@ Output: `OrionClient/bin/Release/net8.0-windows/OrionClient.exe`
 ## Publishing a Release (self-contained single exe)
 
 ```powershell
-dotnet publish OrionClient/OrionClient.csproj -c Release -r win-x64 -p:PublishSingleFile=true --self-contained true
+dotnet publish OrionClientOrionClient.csproj -c Release -r win-x64 -p:PublishSingleFile=true --self-contained true
 ```
 
 Output: `OrionClient/bin/Release/net8.0-windows/win-x64/publish/OrionClient.exe`
